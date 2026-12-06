@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/nyohleonard-nlktech/trust-finder-connect/main/assets/readme-banner.svg" alt="TrustFix — Discover trusted local service providers · Worker profiles · Service requests" width="100%" />
+
+[![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/nyohleonard-nlktech/trust-finder-connect) [![Live app](https://img.shields.io/badge/Live%20App-Open-0E7490?style=flat-square&logo=googlechrome&logoColor=white)](https://trust-fix.nlk-apps.workers.dev/)
+
+</div>
+
 # TrustFix — Trust Finder Connect
 
 **A worker-discovery and service-request platform built with React, TypeScript, TanStack Start, and Supabase.**
